@@ -1,1 +1,3 @@
-<h3 align="center">Pinned: what I've built.<br>Private: what's next.</h3>
+<p align="center">
+  <img src="banner.jpg" alt="Warming up: what's next. Next: on the way. More on the way." width="100%">
+</p>
