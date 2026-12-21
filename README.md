@@ -10,5 +10,3 @@
   <a href="mailto:s29syed@uwaterloo.ca"><img src="https://img.shields.io/badge/Email_me-D97706?style=for-the-badge" alt="Email me" height="28" align="absmiddle"></a>
   for both.
 </h3>
-
-<p align="center">More on the way.</p>
