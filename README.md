@@ -4,7 +4,6 @@
 
 <h3 align="center">Hi, I'm Subhaan. Thanks for stopping by.</h3>
 
-<h3 align="center">I build for screens, servers and the real world.</h3>
 
 <h3 align="center">
   Always happy to chat:&nbsp;
